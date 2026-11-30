@@ -46,6 +46,4 @@
 
 一号员工今天还在不在岗。
 
-[原文链接](https://hoxi.ai/blog/claude-code-account-disabled-twice)
-
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=blog/claude-code-account-disabled-twice)

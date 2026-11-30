@@ -5,7 +5,7 @@
 - **1 号：Claude Code**，干活心细、架构审美在线、能打大仗，是我的首席架构兼主力牛马。
 - **2 号：Codex**，皮实耐操、手速极快，主打一个执行力拉满。
 
-前几天我还在博客洋洋洒洒复盘《[一号员工满月了：Claude Code 两次封号，第三次活下来](https://hoxi.ai/blog/claude-code-account-disabled-twice)》，自以为把风控摸得七七八八，结果打脸来得比编译报错还快。
+前几天我还在博客洋洋洒洒复盘《[一号员工满月了：Claude Code 两次封号，第三次活下来](./claude-code-account-disabled-twice.md)》，自以为把风控摸得七七八八，结果打脸来得比编译报错还快。
 
 两天后，1号员工突然弹窗要求重新登录。我熟练地点下 Google 一键登录，屏幕上冰冷地蹦出一行红字：**Your account has been suspended**
 
@@ -106,5 +106,4 @@
 
 如果额度见底了——去推特底下给义父点个赞吧，不丢人。
 
-
-原文地址：[https://hoxi.ai/blog/claude-code-banned-codex-tibo-reset](https://hoxi.ai/blog/claude-code-banned-codex-tibo-reset)
+![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=blog/claude-code-banned-codex-tibo-reset)

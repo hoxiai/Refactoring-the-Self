@@ -1,7 +1,3 @@
-<p align="right">
-  <a href="./README-zh-Hant.md">繁體中文</a>
-</p>
-
 # 底层重构
 
 ## Life is a legacy system that requires constant refactoring.
@@ -13,7 +9,7 @@
 
 这里没有成功学，也没有技术鸡汤。这里只有辍学、放鸭、抓鳝鱼、学手艺、进城、写代码，和一个从湖北洪湖农村走出来的人，如何在一次次失控之后，把自己从旧系统里慢慢重构出来的真实过程。
 
-更新说明：暂停（待整理好时间，重新从第 16 章开始改版、继续写）。
+更新说明：连载暂停，正在重写，计划从第 14 章开始。
 
 👉 [关于作者](./ABOUT.md)
 
@@ -86,6 +82,12 @@
 👉 [车还没开，人先散了](./blog/car-not-started-people-already-gone.md)
 
 👉 [杀死那个“自嗨”的工匠](./blog/kill-the-self-absorbed-craftsman.md)
+
+👉 [一号员工满月了：Claude Code 两次封号，第三次活下来](./blog/claude-code-account-disabled-twice.md)
+
+👉 [1号员工被封屠，2号员工Codex全靠赛博义父Tibo续命](./blog/claude-code-banned-codex-tibo-reset.md)
+
+👉 [40岁，三件事：认怂、出汗、清账](./blog/life-at-40-three-things.md)
 
 ### 为什么写《底层重构》
 
