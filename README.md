@@ -91,6 +91,8 @@
 
 👉 [帮亲戚 2 周交付了一个 OA，顺手把 Hoxi 开源了](./blog/from-remote-collab-to-hoxi.md)
 
+👉 [戒烟 17 年，今年我又点上了](./blog/quit-smoking-17-years-lit-up-again.md)
+
 ### 为什么写《底层重构》
 
 人生和软件系统其实很像。都会积累技术债，都会经历失控，也都需要不断重构。
