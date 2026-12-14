@@ -89,6 +89,8 @@
 
 👉 [40岁，三件事：认怂、出汗、清账](./blog/life-at-40-three-things.md)
 
+👉 [帮亲戚 2 周交付了一个 OA，顺手把 Hoxi 开源了](./blog/from-remote-collab-to-hoxi.md)
+
 ### 为什么写《底层重构》
 
 人生和软件系统其实很像。都会积累技术债，都会经历失控，也都需要不断重构。
