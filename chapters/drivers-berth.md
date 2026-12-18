@@ -1,6 +1,6 @@
-# 驾驶室里的卧铺
+# 第17章 驾驶室里的卧铺
 
-## —— 铁皮壳子里的光辉岁月
+> 铁皮壳子里的光辉岁月
 
 在修理厂的日子，除了修车，最让我期待的就是三子来。
 
@@ -134,9 +134,8 @@
 
 这样的夜晚，好像不会一直有。
 
-
 ---
 
-[← 上一章：拆开不难，装回去才难](./09-first-overhaul.md) | [返回目录](../README.md) | [下一章：喂不饱的无底洞与五百万的梦 →](./11-before-new-year.md)
+[← 上一章：第一次大修](./first-overhaul.md) | [返回目录](../README.md) | [下一章：过年之前 →](./before-new-year.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/10-drivers-berth)

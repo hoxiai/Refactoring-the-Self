@@ -1,6 +1,6 @@
-# 爷爷的鸭棚
+# 第12章 爷爷的鸭棚
 
-## —— 煤油灯
+> 煤油灯
 
 鸭棚分成两部分。靠农田的一边，是人住的。六根木梁撑起一个小草棚，棚顶和四周都铺着稻草，风大的时候，能听见草叶互相摩擦的沙沙声。棚子不大，刚好够住人。
 
@@ -124,7 +124,7 @@
 
 饭菜很简单，但每一顿都吃得饱。
 
-我十四岁那年的冬天，最后一次跟爷爷在鸭棚里待到那么晚。
+我十三岁那年的冬天，最后一次跟爷爷在鸭棚里待到那么晚。
 
 那天晚上特别冷，风从棚子缝里灌进来，油毡被吹得呼啦呼啦响。
 
@@ -136,6 +136,6 @@
 
 ---
 
-[← 上一章：鼻青脸肿的笑](./04-sixing-village-eels.md) | [返回目录](../README.md) | [下一章：千禧年，第一次进城的少年 →](./06-millennium-first-trip-to-city.md)
+[← 上一章：四星村的鳝鱼](./sixing-village-eels.md) | [返回目录](../README.md) | [下一章：千禧年进城 →](./millennium-first-trip-to-city.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/05-grandpas-duck-shed)

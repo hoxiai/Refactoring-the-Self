@@ -1,6 +1,6 @@
-# 第一次越界
+# 第22章 第一次越界
 
-## —— 一个轮胎、三百块钱
+> 一个轮胎、三百块钱
 
 冬天到了。
 
@@ -124,6 +124,6 @@ QQ还是不停地响。
 
 ---
 
-[← 上一章：蓝光里的另一个世界](./14-redleaf-netbar.md) | [返回目录](../README.md) | [下一章：人开始变得不耐烦的时候 →](./16-afterglow-of-windfall.md)
+[← 上一章：红叶网吧](./redleaf-netbar.md) | [返回目录](../README.md) | [下一章：歪财的余温 →](./afterglow-of-windfall.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/15-first-boundary)

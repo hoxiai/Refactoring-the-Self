@@ -1,6 +1,6 @@
-# 四星村的鳝鱼
+# 第11章 四星村的鳝鱼
 
-## —— 鼻青脸肿的笑
+> 鼻青脸肿的笑
 
 天气热的时候，鸭子容易生病，要多收拾一下鸭棚，给鸭子们提供一个好的环境，就会少生病。
 
@@ -82,6 +82,6 @@
 
 ---
 
-[← 上一章：第一次学会独自面对黑夜](./03-four-hundred-ducks.md) | [返回目录](../README.md) | [下一章：煤油灯 →](./05-grandpas-duck-shed.md)
+[← 上一章：四百只鸭子与田埂上的歌](./four-hundred-ducks.md) | [返回目录](../README.md) | [下一章：爷爷的鸭棚 →](./grandpas-duck-shed.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/04-sixing-village-eels)

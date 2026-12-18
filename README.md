@@ -9,61 +9,75 @@
 
 这里没有成功学，也没有技术鸡汤。这里只有辍学、放鸭、抓鳝鱼、学手艺、进城、写代码，和一个从湖北洪湖农村走出来的人，如何在一次次失控之后，把自己从旧系统里慢慢重构出来的真实过程。
 
-更新说明：连载暂停，正在重写，计划从第 14 章开始。
+更新说明：连载暂停，正在重写，计划从第 21 章开始。
 
 👉 [关于作者](./ABOUT.md)
 
 ### 连载目录
 
-👉 [阅读 第01章：《我被三百块钱赶出了学校》](./chapters/01-kicked-out-for-300.md)
+👉 [阅读 第01章：《三百块钱》](./chapters/kicked-out-for-300.md)
 
-👉 [阅读 第02章：《实验班名单上，没有我的名字》](./chapters/02-experimental-class-list.md)
+👉 [阅读 第02章：《又当了一次哥哥》](./chapters/a-brother-again.md)
 
-👉 [阅读 第03章：《四百只鸭子与田埂上的歌》](./chapters/03-four-hundred-ducks.md)
+👉 [阅读 第03章：《两万块钱》](./chapters/twenty-thousand-yuan.md)
 
-👉 [阅读 第04章：《四星村的鳝鱼》](./chapters/04-sixing-village-eels.md)
+👉 [阅读 第04章：《走夜路》](./chapters/walking-in-the-dark.md)
 
-👉 [阅读 第05章：《爷爷的鸭棚》](./chapters/05-grandpas-duck-shed.md)
+👉 [阅读 第05章：《团圆饭》](./chapters/reunion-dinner.md)
 
-👉 [阅读 第06章：《千禧年，第一次进城的少年》](./chapters/06-millennium-first-trip-to-city.md)
+👉 [阅读 第06章：《接妈妈》](./chapters/bringing-mom-home.md)
 
-👉 [阅读 第07章：《出租屋里的火气》](./chapters/07-rental-room-anger.md)
+👉 [阅读 第07章：《一锅千张》](./chapters/a-pot-of-qianzhang.md)
 
-👉 [阅读 第08章：《黑兮兮的修理槽》](./chapters/08-repair-pit.md)
+👉 [阅读 第08章：《学费》](./chapters/school-fees.md)
 
-👉 [阅读 第09章：《第一次大修》](./chapters/09-first-overhaul.md)
+👉 [阅读 第09章：《实验班名单上，没有我的名字》](./chapters/experimental-class-list.md)
 
-👉 [阅读 第10章：《驾驶室里的卧铺》](./chapters/10-drivers-berth.md)
+👉 [阅读 第10章：《四百只鸭子与田埂上的歌》](./chapters/four-hundred-ducks.md)
 
-👉 [阅读 第11章：《过年之前》](./chapters/11-before-new-year.md)
+👉 [阅读 第11章：《四星村的鳝鱼》](./chapters/sixing-village-eels.md)
 
-👉 [阅读 第12章：《点亮了》](./chapters/12-lit-up.md)
+👉 [阅读 第12章：《爷爷的鸭棚》](./chapters/grandpas-duck-shed.md)
 
-👉 [阅读 第13章：《跑车了》](./chapters/13-on-the-road.md)
+👉 [阅读 第13章：《千禧年进城》](./chapters/millennium-first-trip-to-city.md)
 
-👉 [阅读 第14章：《红叶网吧》](./chapters/14-redleaf-netbar.md)
+👉 [阅读 第14章：《出租屋里的火气》](./chapters/rental-room-anger.md)
 
-👉 [阅读 第15章：《第一次越界》](./chapters/15-first-boundary.md)
+👉 [阅读 第15章：《黑兮兮的修理槽》](./chapters/repair-pit.md)
 
-👉 [阅读 第16章：《歪财的余温》](./chapters/16-afterglow-of-windfall.md)
+👉 [阅读 第16章：《第一次大修》](./chapters/first-overhaul.md)
 
-👉 [阅读 第17章：《飞车》](./chapters/17-motorcycle-crash.md)
+👉 [阅读 第17章：《驾驶室里的卧铺》](./chapters/drivers-berth.md)
 
-👉 [阅读 第18章：《欠债》](./chapters/18-debt.md)
+👉 [阅读 第18章：《过年之前》](./chapters/before-new-year.md)
 
-👉 [阅读 第19章：《太平斧》](./chapters/19-war-axe.md)
+👉 [阅读 第19章：《点亮了》](./chapters/lit-up.md)
 
-👉 [阅读 第20章：《睡在车顶上的日子》](./chapters/20-sleeping-on-roof.md)
+👉 [阅读 第20章：《跑车了》](./chapters/on-the-road.md)
 
-👉 [阅读 第21章：《翻斗车》](./chapters/21-dump-truck.md)
+👉 [阅读 第21章：《红叶网吧》](./chapters/redleaf-netbar.md)
 
-👉 [阅读 第22章：《轻松一点》](./chapters/22-lighten-up.md)
+👉 [阅读 第22章：《第一次越界》](./chapters/first-boundary.md)
 
-👉 [阅读 第23章：《传奇私服》](./chapters/23-legend-private-server.md)
+👉 [阅读 第23章：《歪财的余温》](./chapters/afterglow-of-windfall.md)
 
-👉 [阅读 第24章：《HTML》](./chapters/24-html.md)
+👉 [阅读 第24章：《飞车》](./chapters/motorcycle-crash.md)
 
-👉 [阅读 第25章：《可视聊天》（预告）](./chapters/25-video-chat.md)
+👉 [阅读 第25章：《欠债》](./chapters/debt.md)
+
+👉 [阅读 第26章：《太平斧》](./chapters/war-axe.md)
+
+👉 [阅读 第27章：《睡在车顶上的日子》](./chapters/sleeping-on-roof.md)
+
+👉 [阅读 第28章：《翻斗车》](./chapters/dump-truck.md)
+
+👉 [阅读 第29章：《轻松一点》](./chapters/lighten-up.md)
+
+👉 [阅读 第30章：《传奇私服》](./chapters/legend-private-server.md)
+
+👉 [阅读 第31章：《HTML》](./chapters/html.md)
+
+👉 [阅读 第32章：《可视聊天》（预告）](./chapters/video-chat.md)
 
 ### 番外篇
 
@@ -104,8 +118,6 @@
 
 如果《底层重构》让你有所共鸣，欢迎点个 Star，这是我继续写下去的动力。
 
-
-![comments](https://commentsvg.coller.workers.dev/reconstruct/Refactoring-the-Self.svg?lang=zh)
 
 ---
 

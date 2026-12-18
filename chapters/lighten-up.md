@@ -1,6 +1,6 @@
-# 轻松一点
+# 第29章 轻松一点
 
-## —— 失恋的朋友，和一家叫"轻松一点"的网吧
+> 失恋的朋友，和一家叫"轻松一点"的网吧
 
 可是生活不是只有干活。人停下来以后，那些没处理完的东西，还是会回来。我不联系任何人。
 
@@ -82,6 +82,6 @@
 
 ---
 
-[← 上一章：二十趟土方车，和那一下铲头](./21-dump-truck.md) | [返回目录](../README.md) | [下一章：万鹏、私服，和屏幕后面的那扇门 →](./23-legend-private-server.md)
+[← 上一章：翻斗车](./dump-truck.md) | [返回目录](../README.md) | [下一章：传奇私服 →](./legend-private-server.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/22-lighten-up)

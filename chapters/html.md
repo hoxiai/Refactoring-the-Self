@@ -1,6 +1,6 @@
-# HTML
+# 第31章 HTML
 
-## —— 网页三剑客、照抄的代码，和免费空间
+> 网页三剑客、照抄的代码，和免费空间
 
 我接触了网页。是因为私服需要一个东西。要让别人知道这个服。
 
@@ -80,6 +80,6 @@
 
 ---
 
-[← 上一章：万鹏、私服，和屏幕后面的那扇门](./23-legend-private-server.md) | [返回目录](../README.md) | [下一章：汨罗、摄像头，和屏幕里多出来的一个人 →](./25-video-chat.md)
+[← 上一章：传奇私服](./legend-private-server.md) | [返回目录](../README.md) | [下一章：可视聊天 →](./video-chat.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/24-html)

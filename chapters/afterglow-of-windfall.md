@@ -1,6 +1,6 @@
-# 歪财的余温
+# 第23章 歪财的余温
 
-## —— 人开始变得不耐烦的时候
+> 人开始变得不耐烦的时候
 
 107国道的风一吹起来，就很硬。刮在人脸上，不是冷，是带一点刺。跑车的日子还是老样子。
 
@@ -124,6 +124,6 @@ QQ还是一闪一闪。
 
 ---
 
-[← 上一章：一个轮胎、三百块钱](./15-first-boundary.md) | [返回目录](../README.md) | [下一章：一辆摩托车、一个跟头，以及开始塌掉的人生 →](./17-motorcycle-crash.md)
+[← 上一章：第一次越界](./first-boundary.md) | [返回目录](../README.md) | [下一章：飞车 →](./motorcycle-crash.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/16-afterglow-of-windfall)

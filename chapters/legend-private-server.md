@@ -1,6 +1,6 @@
-# 传奇私服
+# 第30章 传奇私服
 
-## —— 万鹏、私服，和屏幕后面的那扇门
+> 万鹏、私服，和屏幕后面的那扇门
 
 那次挨打以后，我在“轻松一点”里才算真正混了个脸熟。
 
@@ -64,6 +64,6 @@
 
 ---
 
-[← 上一章：失恋的朋友，和一家叫"轻松一点"的网吧](./22-lighten-up.md) | [返回目录](../README.md) | [下一章：网页三剑客、照抄的代码，和免费空间 →](./24-html.md)
+[← 上一章：轻松一点](./lighten-up.md) | [返回目录](../README.md) | [下一章：HTML →](./html.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/23-legend-private-server)

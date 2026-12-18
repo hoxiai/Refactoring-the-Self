@@ -1,6 +1,6 @@
-# 欠债
+# 第25章 欠债
 
-## —— 4800块、3600块，和再也借不到的钱
+> 4800块、3600块，和再也借不到的钱
 
 车是我摔的。那辆车买的是4800块钱。我把手里剩下的500块钱先赔了进去，还是差4300。
 
@@ -102,6 +102,6 @@
 
 ---
 
-[← 上一章：一辆摩托车、一个跟头，以及开始塌掉的人生](./17-motorcycle-crash.md) | [返回目录](../README.md) | [下一章：三个人、一把斧头，和树丛里那一眼 →](./19-war-axe.md)
+[← 上一章：飞车](./motorcycle-crash.md) | [返回目录](../README.md) | [下一章：太平斧 →](./war-axe.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/18-debt)

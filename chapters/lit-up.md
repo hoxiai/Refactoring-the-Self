@@ -1,6 +1,6 @@
-# 点亮了
+# 第19章 点亮了
 
-## —— 一把烙铁与一碗红烧肉
+> 一把烙铁与一碗红烧肉
 
 在那天卧铺睡觉后不久的一天，三子来找我："我带你去个地方。"
 
@@ -84,6 +84,6 @@
 
 ---
 
-[← 上一章：喂不饱的无底洞与五百万的梦](./11-before-new-year.md) | [返回目录](../README.md) | [下一章：107国道的夜风 →](./13-on-the-road.md)
+[← 上一章：过年之前](./before-new-year.md) | [返回目录](../README.md) | [下一章：跑车了 →](./on-the-road.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/12-lit-up)

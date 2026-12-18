@@ -1,10 +1,10 @@
-# 四百只鸭子与田埂上的歌
+# 第10章 四百只鸭子与田埂上的歌
 
-## —— 第一次学会独自面对黑夜
+> 第一次学会独自面对黑夜
 
 辍学以后，我的人生是从四百只鸭子开始的。
 
-那一年，我十四岁。
+那一年，我十三岁。
 
 爷爷养了一大群鸭子，四百多只。灰白色的羽毛连成一片，远远看去，像是谁把一朵云扔到了田野里。
 
@@ -66,9 +66,9 @@
 
 我很害怕。真的害怕。
 
-但我告诉自己，都 14 岁了，我怎么能怕。
+但我告诉自己，都 13 岁了，我怎么能怕。
 
-硬着头皮走夜路，脚步越来越快，最后几乎变成小跑。越是跑，就感觉后面有东西跟着自己，就会越拍越快，越快越怕。
+硬着头皮走夜路，脚步越来越快，最后几乎变成小跑。越是跑，就感觉后面有东西跟着自己，就会越怕越快，越快越怕。
 
 我听着鸟叫，感觉他们像跟我在讲话，我不知道该回答什么。
 
@@ -88,11 +88,8 @@
 
 我跟着爷爷放了一年鸭子。学会了看天气，学会了赶鸭群，学会了在泥巴路上走一天不喊累，也学会了一个人面对漫长的黑夜。
 
-
-![comments](https://commentsvg.coller.workers.dev/reconstruct/03-four-hundred-ducks.svg?lang=zh)
-
 ---
 
-[← 上一章：一七班与半个馒头](./02-experimental-class-list.md) | [返回目录](../README.md) | [下一章：鼻青脸肿的笑 →](./04-sixing-village-eels.md)
+[← 上一章：实验班名单上，没有我的名字](./experimental-class-list.md) | [返回目录](../README.md) | [下一章：四星村的鳝鱼 →](./sixing-village-eels.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/03-four-hundred-ducks)

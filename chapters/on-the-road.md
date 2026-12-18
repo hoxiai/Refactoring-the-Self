@@ -1,6 +1,6 @@
-# 跑车了
+# 第20章 跑车了
 
-## —— 107国道的夜风
+> 107国道的夜风
 
 2001年入春，跟着肖叔修车已经整整一年了。这一年里，我几乎没有一天是干净的。每天一大早，车还没进厂，我就已经拿着工具，把修理槽周围收拾好。等第一辆客车慢慢倒进来，我们就钻进那条不到一米宽的槽里，仰着头，一干就是一天。
 
@@ -160,6 +160,6 @@
 
 ---
 
-[← 上一章：一把烙铁与一碗红烧肉](./12-lit-up.md) | [返回目录](../README.md) | [下一章：蓝光里的另一个世界 →](./14-redleaf-netbar.md)
+[← 上一章：点亮了](./lit-up.md) | [返回目录](../README.md) | [下一章：红叶网吧 →](./redleaf-netbar.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/13-on-the-road)

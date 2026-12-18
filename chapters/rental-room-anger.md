@@ -1,6 +1,6 @@
-# 出租屋里的火气
+# 第14章 出租屋里的火气
 
-## —— 曹憨子的那盆水
+> 曹憨子的那盆水
 
 刚进修理厂那段时间，我和曹憨子并不熟。为了省钱，我们合租了一间小屋子。一张床，我睡里边，他睡外边。
 
@@ -106,6 +106,6 @@
 
 ---
 
-[← 上一章：千禧年，第一次进城的少年](./06-millennium-first-trip-to-city.md) | [返回目录](../README.md) | [下一章：那些叫"小师傅"的女孩 →](./08-repair-pit.md)
+[← 上一章：千禧年进城](./millennium-first-trip-to-city.md) | [返回目录](../README.md) | [下一章：黑兮兮的修理槽 →](./repair-pit.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/07-rental-room-anger)

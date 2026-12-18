@@ -1,6 +1,6 @@
-# 第一次大修
+# 第16章 第一次大修
 
-## —— 拆开不难，装回去才难
+> 拆开不难，装回去才难
 
 进修理厂没多久，就遇到了一次"大修"。
 
@@ -74,6 +74,6 @@
 
 ---
 
-[← 上一章：那些叫"小师傅"的女孩](./08-repair-pit.md) | [返回目录](../README.md) | [下一章：铁皮壳子里的光辉岁月 →](./10-drivers-berth.md)
+[← 上一章：黑兮兮的修理槽](./repair-pit.md) | [返回目录](../README.md) | [下一章：驾驶室里的卧铺 →](./drivers-berth.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/09-first-overhaul)

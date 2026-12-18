@@ -1,6 +1,6 @@
-# 黑兮兮的修理槽
+# 第15章 黑兮兮的修理槽
 
-## —— 那些叫"小师傅"的女孩
+> 那些叫"小师傅"的女孩
 
 修理厂的日子，是从黑色开始的。
 
@@ -106,7 +106,7 @@
 
 那种开心，其实很简单。
 
-是一个十五岁的少年，在一个又黑又热的地方，被人叫了一声"小师傅"。
+是一个十四岁的少年，在一个又黑又热的地方，被人叫了一声"小师傅"。
 
 多年以后，我已经记不清她们的脸。
 
@@ -120,6 +120,6 @@
 
 ---
 
-[← 上一章：曹憨子的那盆水](./07-rental-room-anger.md) | [返回目录](../README.md) | [下一章：拆开不难，装回去才难 →](./09-first-overhaul.md)
+[← 上一章：出租屋里的火气](./rental-room-anger.md) | [返回目录](../README.md) | [下一章：第一次大修 →](./first-overhaul.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/08-repair-pit)

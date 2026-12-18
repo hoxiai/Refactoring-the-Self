@@ -1,6 +1,6 @@
-# 翻斗车
+# 第28章 翻斗车
 
-## —— 二十趟土方车，和那一下铲头
+> 二十趟土方车，和那一下铲头
 
 后来有一天，刘老六过来找我。
 
@@ -92,6 +92,6 @@
 
 ---
 
-[← 上一章：爬上车顶，看见星星还有奶奶](./20-sleeping-on-roof.md) | [返回目录](../README.md) | [下一章：失恋的朋友，和一家叫"轻松一点"的网吧 →](./22-lighten-up.md)
+[← 上一章：睡在车顶上的日子](./sleeping-on-roof.md) | [返回目录](../README.md) | [下一章：轻松一点 →](./lighten-up.md)
 
 ![Visits](https://svgstat.com/svg/refactoring-the-self/counter/visits.svg?page_id=chapters/21-dump-truck)
